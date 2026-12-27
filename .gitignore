@@ -1,0 +1,10 @@
+profile/
+jobs/
+applications/
+tracker/
+digests/
+.env
+*.pdf
+*.docx
+__pycache__/
+.claude/settings.local.json
